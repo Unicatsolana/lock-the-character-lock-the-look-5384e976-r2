@@ -12,7 +12,7 @@ One reusable AI video formula that keeps an original animated character recogniz
 python3 main.py
 ```
 
-Writes the formula (999 characters) to `/output/entry.txt`, or to a path given as the first argument.
+Writes the formula (1000 characters) to `/output/entry.txt`, or to a path given as the first argument.
 
 ---
 
